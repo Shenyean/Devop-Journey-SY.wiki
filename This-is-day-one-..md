@@ -1,5 +1,7 @@
 Welcome to the Devop-Journey-SY wiki!
+
 This is the Offical day one of my devops journey and I intend to document it as far as i can go. 
+
 I have been working on kodekloud for the last couple of days and i have completed some of the basic linux lesson. 
 I am starting to work on kodekloud 100 days of dev ops  .
 The first puzzle for today is to create a user with non interactive shell. 
