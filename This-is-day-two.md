@@ -53,3 +53,4 @@ Create a linus user with expiry
 I would like to catch up with the docker topic i tried to cover today . 
 docker engine
 
+run -v /opt/data:/var/lib/mysql -d  --name mysql-db -e MYSQL_ROOT_PASSWORD=db_pass123 mysql
