@@ -25,3 +25,11 @@ this is how you can create a IP
 `aws ec2 allocate-address \
     --domain vpc \
     --tag-specifications 'ResourceType=elastic-ip,Tags=[{Key=Name,Value=abc}]'`
+
+3.Linux
+How to turn off ssh root access for all user . 
+First we need to configure the SSHD 
+the first mistake i made was not updating the SShd in every server 
+so go into every server, find the ssdh config and change the permission
+
+*sudo vi /etc/ssh/sshd_config
